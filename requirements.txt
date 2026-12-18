@@ -1,0 +1,11 @@
+python==3.10
+numpy==1.23.5
+pandas
+pyarrow
+scipy==1.10.1
+scikit-learn==1.2.2
+tabpfn==2.0.9
+torch==2.4.1  # deep-learning comparators and TabPFN (GPU optional)
+h5py
+matplotlib
+joblib
